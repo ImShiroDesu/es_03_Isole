@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Le Isole Siciliane — Analisi geologica delle isole siciliane</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="contenitore">
+      <a class="logo" href="index.html">Analisi geologica delle isole siciliane</a>
+      <nav aria-label="Principale">
+        <a class="attivo" href="pagina-isole.html">Isole</a>
+        <a href="about.html">About</a>
+        <a href="tema-trasversale.html">Evoluzione Morfologica</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="apertura">
+      <div class="contenitore">
+        <h1>Le Isole Siciliane</h1>
+        <p class="introduzione">Un viaggio tra geologia e storia alla scoperta degli arcipelaghi che circondano la Sicilia.</p>
+        <figure>
+          <img src="img/sicilia.jpg" alt="Immagine satellitare della Sicilia">
+        </figure>
+      </div>
+    </section>
+
+    <section class="storia">
+      <div class="contenitore">
+        <h2>Storia</h2>
+        <p>Crocevia strategico nel cuore del Mediterraneo, gli arcipelaghi siciliani sono stati abitati fin dal Neolitico, quando il commercio dell’ossidiana rese le Eolie un polo vitale per le prime civiltà. Nei secoli successivi, Fenici, Greci, Romani e Arabi hanno lasciato tracce indelebili su queste coste, sfruttandone i porti naturali e le risorse. Dalla navigazione antica fino alle trasformazioni dell’età moderna, la storia di ogni isola racconta un legame indissolubile tra l’uomo e un territorio tanto affascinante quanto impervio.</p>
+      </div>
+    </section>
+
+    <section class="evoluzione">
+      <div class="contenitore">
+        <div class="titolo-sezione">
+          <h2>Evoluzione morfologica</h2>
+          <a class="freccia" href="tema-trasversale.html">Scopri di più <span aria-hidden="true">→</span></a>
+        </div>
+        <figure>
+          <img src="img/evoluzione-morfologica.png" alt="Veduta panoramica di un’isola vulcanica siciliana" loading="lazy">
+          <figcaption>Il cono vulcanico dell'isola di Vulcano, esempio emblematico dell'attività geologica che ha plasmato l'arcipelago eoliano nel corso dei millenni.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="altre-isole">
+      <div class="contenitore">
+        <div class="filtri">
+          <h2 class="etichetta">Le isole</h2>
+          <a class="filtro" href="pagina-isole.html">Tutte</a>
+          <button type="button" class="filtro attivo" data-gruppo="eolie" aria-pressed="true">Eolie</button>
+          <button type="button" class="filtro" data-gruppo="egadi" aria-pressed="false">Egadi</button>
+          <button type="button" class="filtro" data-gruppo="pelagie" aria-pressed="false">Pelagie</button>
+          <button type="button" class="filtro" data-gruppo="ustica" aria-pressed="false">Ustica</button>
+          <button type="button" class="filtro" data-gruppo="pantelleria" aria-pressed="false">Pantelleria</button>
+        </div>
+        <div class="slider">
+          <article class="scheda" data-gruppo="eolie">
+            <a class="immagine" href="salina.html" tabindex="-1" aria-hidden="true">
+              <img src="img/salina.jpg" alt="Veduta di Salina" loading="lazy">
+            </a>
+            <p class="etichetta">Isola</p>
+            <a class="freccia" href="salina.html">Salina <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="scheda" data-gruppo="eolie">
+            <a class="immagine" href="alicudi.html" tabindex="-1" aria-hidden="true">
+              <img src="img/alicudi.jpg" alt="Veduta di Alicudi" loading="lazy">
+            </a>
+            <p class="etichetta">Isola</p>
+            <a class="freccia" href="alicudi.html">Alicudi <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="scheda" data-gruppo="egadi">
+            <a class="immagine" href="favignana.html" tabindex="-1" aria-hidden="true">
+              <img src="img/favignana.jpg" alt="Veduta di Favignana" loading="lazy">
+            </a>
+            <p class="etichetta">Isola</p>
+            <a class="freccia" href="favignana.html">Favignana <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="scheda" data-gruppo="pelagie">
+            <a class="immagine" href="lampedusa.html" tabindex="-1" aria-hidden="true">
+              <img src="img/lampedusa.jpg" alt="Veduta di Lampedusa" loading="lazy">
+            </a>
+            <p class="etichetta">Isola</p>
+            <a class="freccia" href="lampedusa.html">Lampedusa <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="scheda" data-gruppo="ustica">
+            <a class="immagine" href="ustica.html" tabindex="-1" aria-hidden="true">
+              <img src="img/ustica.jpg" alt="Veduta di Ustica" loading="lazy">
+            </a>
+            <p class="etichetta">Isola</p>
+            <a class="freccia" href="ustica.html">Ustica <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="scheda" data-gruppo="pantelleria">
+            <a class="immagine" href="pantelleria.html" tabindex="-1" aria-hidden="true">
+              <img src="img/pantelleria.jpg" alt="Veduta di Pantelleria" loading="lazy">
+            </a>
+            <p class="etichetta">Isola</p>
+            <a class="freccia" href="pantelleria.html">Pantelleria <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="contenitore">
+      <p class="titolo-footer">Analisi geologica delle isole siciliane</p>
+      <nav aria-label="Footer">
+        <a class="attivo" href="index.html">Il progetto</a> <span aria-hidden="true">·</span> <a href="fonti.html">Le fonti</a> <span aria-hidden="true">·</span> <a href="contatti.html">contatti</a>
+      </nav>
+      <p class="crediti">Fonti: Istat, popolazione residente al 1° gennaio 2026 (stima) e superficie del comune; ARERA, isole minori non interconnesse. Foto da Wikimedia Commons: Bernard Gagnon (CC BY 4.0), Isjc99 (CC BY-SA 4.0), Mélissa, geodiversite.net (CC BY-SA 3.0).</p>
+    </div>
+  </footer>
+
+  <script>
+    const slider = document.querySelector('.slider');
+    const filtri = document.querySelectorAll('.filtro[data-gruppo]');
+    filtri.forEach(function (filtro) {
+      filtro.addEventListener('click', function () {
+        const scheda = slider.querySelector('[data-gruppo="' + filtro.dataset.gruppo + '"]');
+        const sinistra = scheda.getBoundingClientRect().left - slider.getBoundingClientRect().left + slider.scrollLeft;
+        slider.scrollTo({ left: sinistra, behavior: 'smooth' });
+        filtri.forEach(function (f) {
+          f.classList.toggle('attivo', f === filtro);
+          f.setAttribute('aria-pressed', f === filtro);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
